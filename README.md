@@ -1,0 +1,1 @@
+Análise de Churn no setor bancário utilizando Python. Estudo focado em retenção de clientes, engajamento financeiro e elasticidade de portfólio para reduzir evasão e otimizar a manutenção de carteira.
